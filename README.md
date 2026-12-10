@@ -4,7 +4,8 @@
 **Case Study:** Sui Unique Academy, Ijegun, Lagos State, Nigeria.
 
 **Researcher:** Ajirioghene Grace Ovih  
-**Programme:** Master of Information Technology (MIT)  
+**Programme:** Master of Information Technology (MIT) 
+**Specialisation:** Artificial Intelligence and Machine Learning (AI & ML)
 **University:** Iconic Open University
 
 ## Final Project Submission
