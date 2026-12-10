@@ -1,4 +1,3 @@
-
 # Development of an AI-Based Early Warning System for Identifying Students at Risk of Persistent Lateness
 
 **Case Study:** Sui Unique Academy, Ijegun, Lagos State, Nigeria.
@@ -17,7 +16,9 @@
 
 ## Live Application
 
-Streamlit deployment in progress. The application link will be added after successful deployment and testing.
+[Open the hosted Streamlit application](https://sui-unique-lateness-system.streamlit.app/)
+
+Staff-role demonstration credentials are provided privately.
 
 ## Technologies Used
 
