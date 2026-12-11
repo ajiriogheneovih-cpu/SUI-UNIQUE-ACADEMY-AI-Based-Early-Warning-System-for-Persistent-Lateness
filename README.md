@@ -10,6 +10,7 @@
 ## Final Project Submission
 
 - [Approved Project Dissertation (PDF)](Ajirioghene_Grace_Ovih_MIT_800_Project.pdf)
+- [Project Defence Presentation (PowerPoint)](Ajiroghene_Grace_Ovih_Slides_Project_MIT%20800.pptx)
 - [Final Application Source Code](defence/sui_unique_dashboard_admin_escalations.py)
 - [Complete Machine Learning and Research Source Code](defence/complete_research_source.zip)
 - [Application and Deployment Files](defence/)
